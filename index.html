@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lingua - Language Translator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand-mark">L</div>
+      <div>
+        <p class="eyebrow">LANGUAGE TRANSLATION TOOL</p>
+        <h1>Lingua <span>Translator</span></h1>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="tag">Break language barriers</p>
+      <h2>Every language, <span>one place.</span></h2>
+      <p class="subtext">Enter your text, choose your languages, and get a translation in seconds.</p>
+    </section>
+
+    <section class="translator-card" aria-label="Translator">
+      <div class="language-row">
+        <label class="language-box">
+          <span>FROM</span>
+          <select id="sourceLanguage" aria-label="Source language">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="mr">Marathi</option>
+            <option value="gu">Gujarati</option>
+            <option value="bn">Bengali</option>
+            <option value="ta">Tamil</option>
+            <option value="te">Telugu</option>
+            <option value="ur">Urdu</option>
+            <option value="pa">Punjabi</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="it">Italian</option>
+            <option value="pt">Portuguese</option>
+            <option value="ru">Russian</option>
+            <option value="ja">Japanese</option>
+            <option value="ko">Korean</option>
+            <option value="zh-CN">Chinese (Simplified)</option>
+            <option value="ar">Arabic</option>
+          </select>
+        </label>
+
+        <button class="swap-button" id="swapButton" type="button" title="Swap languages" aria-label="Swap languages">⇄</button>
+
+        <label class="language-box">
+          <span>TO</span>
+          <select id="targetLanguage" aria-label="Target language">
+            <option value="hi" selected>Hindi</option>
+            <option value="en">English</option>
+            <option value="mr">Marathi</option>
+            <option value="gu">Gujarati</option>
+            <option value="bn">Bengali</option>
+            <option value="ta">Tamil</option>
+            <option value="te">Telugu</option>
+            <option value="ur">Urdu</option>
+            <option value="pa">Punjabi</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+            <option value="de">German</option>
+            <option value="it">Italian</option>
+            <option value="pt">Portuguese</option>
+            <option value="ru">Russian</option>
+            <option value="ja">Japanese</option>
+            <option value="ko">Korean</option>
+            <option value="zh-CN">Chinese (Simplified)</option>
+            <option value="ar">Arabic</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="text-grid">
+        <div class="text-panel">
+          <div class="panel-heading"><span>Your text</span><span id="charCount">0 / 500 bytes</span></div>
+          <textarea id="inputText" maxlength="500" placeholder="Type or paste the text you want to translate..." aria-label="Text to translate"></textarea>
+          <div class="panel-footer"><span>Enter the text above</span><button id="clearButton" class="text-button" type="button">Clear</button></div>
+        </div>
+        <div class="text-panel result-panel">
+          <div class="panel-heading"><span>Translation</span><span class="result-label">RESULT</span></div>
+          <div id="outputText" class="output" aria-live="polite">Your translated text will appear here.</div>
+          <div class="panel-footer"><span id="resultLanguage">Hindi</span><div class="result-actions"><button id="speakButton" class="text-button" type="button" disabled>▶ Listen</button><button id="copyButton" class="text-button" type="button" disabled>Copy</button></div></div>
+        </div>
+      </div>
+
+      <button id="translateButton" class="translate-button" type="button"><span>Translate text</span><span>→</span></button>
+      <p id="statusMessage" class="status" role="status">Powered by the MyMemory Translation API.</p>
+    </section>
+
+    <footer>
+      <span>Lingua Translator</span>
+      <span>Made with HTML, CSS & JavaScript</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

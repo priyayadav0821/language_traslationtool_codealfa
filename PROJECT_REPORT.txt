@@ -1,0 +1,34 @@
+INTERNSHIP PROJECT REPORT
+LANGUAGE TRANSLATION TOOL
+
+1. INTRODUCTION
+The Language Translation Tool is a web-based application that helps users translate text from one language into another. It provides a simple interface where users enter text, select the source and target languages, and view the translated output.
+
+2. OBJECTIVES
+- To create a simple and user-friendly translation interface.
+- To allow users to select source and target languages.
+- To connect the application to a translation API.
+- To display translated text clearly.
+- To provide copy and text-to-speech features.
+
+3. SOFTWARE AND TECHNOLOGIES
+HTML5, CSS3, JavaScript, MyMemory Translation API, and a modern web browser.
+
+4. WORKING
+The user enters text and selects two languages. JavaScript validates the input and sends a request to the MyMemory Translation API. The API returns a JSON response. The application extracts the translated text and displays it in the result panel. The user can copy the result or listen to it using the browser's speech feature.
+
+5. FEATURES
+- Source and target language dropdowns.
+- Translation through an online API.
+- Translation result display.
+- Input validation and status messages.
+- Clear and swap language controls.
+- Copy translated text.
+- Text-to-speech.
+- Responsive design for mobile and desktop screens.
+
+6. CONCLUSION
+The project demonstrates how HTML, CSS, and JavaScript can be combined with a translation API to create a useful language translation website. It also provides practical experience in handling user input, making API requests, processing JSON responses, and updating a web page dynamically.
+
+7. LIMITATIONS
+The application requires an internet connection. Translation quality, supported language pairs, service availability, and free usage limits depend on the external API provider.
